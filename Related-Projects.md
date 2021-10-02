@@ -15,6 +15,7 @@ This page can be edited by anyone. If you've ported this color scheme to another
 - [Alacritty](https://github.com/sainnhe/sonokai/tree/master/alacritty) by [@sainnhe](https://github.com/sainnhe)
 - [Kitty](https://github.com/rsaihe/sonokai-kitty) by [@rsaihe](https://github.com/rsaihe)
 - [iTerm2](https://github.com/jose-elias-alvarez/sonokai-iterm2) by [@jose-elias-alvarez](https://github.com/jose-elias-alvarez)
+- [Windows Terminal](https://github.com/g-e-o-m-e-t-r-i-c/sonokai-windows-terminal) by [@g-e-o-m-e-t-r-i-c](https://github.com/g-e-o-m-e-t-r-i-c)
 
 ### Other
 
