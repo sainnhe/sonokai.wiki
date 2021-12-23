@@ -6,6 +6,10 @@ This page can be edited by anyone. If you've ported this color scheme to another
 
 **Note**: The following projects are sorted by alphabet.
 
+### IDE
+
+- [Visual Studio](https://marketplace.visualstudio.com/items?itemName=sainnhe.sonokai-vs) by [@sainnhe](https://github.com/sainnhe)
+
 ### Code Editor
 
 - [Visual Studio Code](https://github.com/sainnhe/sonokai-vscode) by [@sainnhe](https://github.com/sainnhe)
