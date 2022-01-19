@@ -27,4 +27,4 @@ This page can be edited by anyone. If you've ported this color scheme to another
 
 - [Firefox](https://gitlab.com/sainnhe/sonokai-firefox) by [@sainnhe](https://github.com/sainnhe)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
-- [Zsh](https://github.com/sainnhe/sonokai/tree/master/zsh) by [@sainnhe](https://github.com/sainnhe)
+- [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
