@@ -16,7 +16,7 @@ This page can be edited by anyone. If you've ported this color scheme to another
 
 ### Terminal Emulators
 
-- [Alacritty](https://github.com/sainnhe/sonokai/tree/master/alacritty) by [@sainnhe](https://github.com/sainnhe)
+- [Alacritty](https://gist.github.com/sainnhe/e5c4512d5bcfcb46afd493beb86223c6) by [@sainnhe](https://github.com/sainnhe)
 - [Kitty](https://github.com/rsaihe/sonokai-kitty) by [@rsaihe](https://github.com/rsaihe)
 - [Konsole](https://store.kde.org/c/1639835) by [@sainnhe](https://github.com/sainnhe)
 - [iTerm2](https://github.com/jose-elias-alvarez/sonokai-iterm2) by [@jose-elias-alvarez](https://github.com/jose-elias-alvarez)
