@@ -6,7 +6,7 @@ This page can be edited by anyone. If you ported this color scheme to other apps
 
 Color reference: [/autoload/sonokai.vim](https://github.com/sainnhe/sonokai/blob/master/autoload/sonokai.vim)
 
-**Note:** The following projects are sorted by lexicographically.
+**Note:** The following projects are sorted lexicographically.
 
 ### IDE
 
