@@ -2,7 +2,7 @@
 
 This wiki page lists some ports of this color scheme for other apps.
 
-This page can be edited by anyone. If you ported this color scheme to other apps, feel free to share them here ;)
+This page can be edited by anyone. If you ported this color scheme to another app, feel free to share it here ;)
 
 Color reference: [/autoload/sonokai.vim](https://github.com/sainnhe/sonokai/blob/master/autoload/sonokai.vim)
 
@@ -19,10 +19,10 @@ Color reference: [/autoload/sonokai.vim](https://github.com/sainnhe/sonokai/blob
 ### Terminal Emulators
 
 - [Alacritty](https://gist.github.com/sainnhe/e5c4512d5bcfcb46afd493beb86223c6) by [@sainnhe](https://github.com/sainnhe)
-- [Kitty](https://github.com/rsaihe/sonokai-kitty) by [@rsaihe](https://github.com/rsaihe)
-- [Konsole](https://store.kde.org/c/1639835) by [@sainnhe](https://github.com/sainnhe)
 - [iTerm2](https://github.com/jose-elias-alvarez/sonokai-iterm2) by [@jose-elias-alvarez](https://github.com/jose-elias-alvarez)
 - [iTerm2](https://github.com/sainnhe/dotfiles/tree/master/.macos/iTerm2/colors) by [@sainnhe](https://github.com/sainnhe)
+- [Kitty](https://github.com/rsaihe/sonokai-kitty) by [@rsaihe](https://github.com/rsaihe)
+- [Konsole](https://store.kde.org/c/1639835) by [@sainnhe](https://github.com/sainnhe)
 - [Windows Terminal](https://github.com/g-e-o-m-e-t-r-i-c/sonokai-windows-terminal) by [@g-e-o-m-e-t-r-i-c](https://github.com/g-e-o-m-e-t-r-i-c)
 
 ### Other
