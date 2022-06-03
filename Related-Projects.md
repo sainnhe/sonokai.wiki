@@ -11,6 +11,7 @@ Color reference: [/autoload/sonokai.vim](https://github.com/sainnhe/sonokai/blob
 ### IDE
 
 - [Visual Studio](https://marketplace.visualstudio.com/items?itemName=sainnhe.sonokai-vs) by [@sainnhe](https://github.com/sainnhe)
+- [XCode](https://github.com/sainnhe/sonokai-xcode) by [@sainnhe](https://github.com/sainnhe)
 
 ### Code Editor
 
