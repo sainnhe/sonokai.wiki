@@ -29,5 +29,6 @@ Color reference: [/autoload/sonokai.vim](https://github.com/sainnhe/sonokai/blob
 ### Other
 
 - [Firefox](https://git.sainnhe.dev/sainnhe/sonokai-firefox) by [@sainnhe](https://github.com/sainnhe)
+- [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
