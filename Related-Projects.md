@@ -4,7 +4,7 @@ This wiki page lists some ports of this color scheme for other apps.
 
 This page can be edited by anyone. If you ported this color scheme to another app, feel free to share it here ;)
 
-Color reference: [/autoload/sonokai.vim](https://github.com/sainnhe/sonokai/blob/master/autoload/sonokai.vim)
+Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide/#color-palette)
 
 **Note:** The following projects are sorted lexicographically.
 
