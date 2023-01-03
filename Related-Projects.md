@@ -16,6 +16,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 ### Code Editor
 
 - [Visual Studio Code](https://github.com/sainnhe/sonokai-vscode) by [@sainnhe](https://github.com/sainnhe)
+- [Helix Editor](https://github.com/helix-editor/helix/blob/master/runtime/themes/sonokai.toml) by [@p4ymak](https://github.com/p4ymak)
 
 ### Terminal Emulators
 
