@@ -11,7 +11,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 ### IDE
 
 - [Visual Studio](https://marketplace.visualstudio.com/items?itemName=sainnhe.sonokai-vs) by [@sainnhe](https://github.com/sainnhe)
-- [XCode](https://git.sainnhe.dev/sainnhe/sonokai-xcode) by [@sainnhe](https://github.com/sainnhe)
+- [XCode](https://github.com/sainnhe/sonokai-xcode) by [@sainnhe](https://github.com/sainnhe)
 
 ### Code Editor
 
@@ -29,7 +29,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 
 ### Other
 
-- [Firefox](https://git.sainnhe.dev/sainnhe/sonokai-firefox) by [@sainnhe](https://github.com/sainnhe)
-- [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
+- [Firefox](https://github.com/sainnhe/sonokai-firefox) by [@sainnhe](https://github.com/sainnhe)
+- [Gitea](https://github.com/sainnhe/gitea-themes) by [@sainnhe](https://github.com/sainnhe)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe)
